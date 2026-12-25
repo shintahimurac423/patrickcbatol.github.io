@@ -1,5 +1,272 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Patrick Batol — professional career portfolio"><title>Patrick Batol | Career Portfolio</title><style>
-:root{color-scheme:dark;--green:#65ffa9;--muted:#a6bcb3;--bg:#07110e}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#edf8f2;font:16px/1.65 system-ui,sans-serif}canvas{position:fixed;inset:0;width:100%;height:100%;opacity:.18;pointer-events:none;z-index:-1}header{position:sticky;top:0;background:#07110eee;backdrop-filter:blur(14px);border-bottom:1px solid #244337;z-index:2}nav{max-width:1100px;margin:auto;padding:16px 24px;display:flex;gap:20px;align-items:center;flex-wrap:wrap}nav strong{margin-right:auto;color:var(--green);font-family:monospace}a{color:var(--green);text-decoration:none}nav a{font-size:13px;color:#c4d6cd}a:hover{text-decoration:underline}main{max-width:1100px;margin:auto;padding:0 24px}section{padding:72px 0;scroll-margin-top:100px;border-bottom:1px solid #244337}.hero{min-height:72vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}small,.eyebrow{font:13px monospace;letter-spacing:2px;color:var(--green)}h1{font-size:clamp(48px,9vw,96px);line-height:1.05;margin:20px 0;letter-spacing:-.06em}h2{font-size:clamp(28px,5vw,44px);letter-spacing:-.035em;margin:12px 0 26px}h3{margin:0 0 8px;font-size:20px}p{color:var(--muted);max-width:70ch}.hero p{font-size:20px}.button{display:inline-block;border:1px solid var(--green);padding:12px 22px;border-radius:6px;margin:12px 10px 0 0}.primary{background:var(--green);color:#07110e;font-weight:700}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.card{background:#0b1a15e8;border:1px solid #28493b;border-radius:12px;padding:24px;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-4px);border-color:var(--green)}.timeline{border-left:1px solid var(--green);padding-left:25px}.timeline article{margin-bottom:30px}.tags{display:flex;flex-wrap:wrap;gap:10px}.tags span{border:1px solid #36584a;border-radius:6px;padding:8px 14px;background:#0b1a15}footer{padding:30px;text-align:center;color:var(--muted)}.cursor{display:inline-block;width:10px;height:1em;background:var(--green);vertical-align:middle;animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important;transition:none!important}canvas{display:none}}@media(max-width:600px){nav{gap:12px}nav strong{width:100%}section{padding:48px 0}.hero{min-height:65vh}}
-</style></head><body><canvas id="rain" aria-hidden="true"></canvas><header><nav aria-label="Main navigation"><strong>PB / PORTFOLIO</strong><a href="#about">About</a><a href="#career">Career</a><a href="#skills">Skills</a><a href="#projects">Projects</a></nav></header><main><section class="hero"><span class="eyebrow">SYSTEM ONLINE / PROFESSIONAL PORTFOLIO</span><h1>Patrick<br>Batol<span style="color:var(--green)">.</span></h1><div class="eyebrow">OPERATIONS · ANALYSIS · TECHNOLOGY <span class="cursor"></span></div><p>Over a decade of experience connecting people, processes and technology — from customer support and quality assurance to real estate operations and business acquisition analysis.</p><div><a class="button primary" href="#career">Explore my experience</a><a class="button" href="#projects">View projects</a></div></section><section id="about"><small>01 / PROFILE</small><h2>About me</h2><p>I bring a practical, analytical approach to operations, research and process improvement. My background spans customer service, technical support, training, quality assurance, real estate operations and M&amp;A deal sourcing. I enjoy learning new technologies and finding ways to make complex workflows more efficient.</p><div class="grid"><div class="card"><h2 style="color:var(--green);margin:0">10+</h2>Years of professional experience</div><div class="card"><h3>Cross-functional</h3><p>Operations, analysis and technology</p></div></div></section><section id="career"><small>02 / EXPERIENCE</small><h2>Career journey</h2><div class="timeline"><article><h3>M&amp;A research and deal sourcing</h3><p>Business acquisition screening, financial review, broker outreach and opportunity tracking.</p></article><article><h3>Real estate operations</h3><p>Lead management, CRM workflows, quality audits, performance reporting and property research.</p></article><article><h3>Starlink project operations</h3><p>Installer recruitment and training, deployment logistics and payroll coordination.</p></article><article><h3>Training and quality assurance</h3><p>Quality evaluation, coaching, training and customer experience improvement.</p></article><article><h3>Customer service and technical support</h3><p>Email and chat support, troubleshooting and customer issue resolution.</p></article></div></section><section id="skills"><small>03 / CAPABILITIES</small><h2>Skills and technology</h2><div class="grid"><div class="card"><h3>Business analysis</h3><p>Deal screening, financial analysis, research and reporting.</p></div><div class="card"><h3>Operations</h3><p>Quality assurance, training, workflow management and performance tracking.</p></div><div class="card"><h3>Technology</h3><p>CRM platforms, spreadsheets, automation and AI-assisted workflows.</p></div></div><h3 style="margin-top:32px">Tools</h3><div class="tags"><span>Excel</span><span>Power BI</span><span>Salesforce</span><span>Podio</span><span>REISift</span><span>PropStream</span><span>Zapier</span><span>Canva</span><span>ChatGPT</span></div></section><section id="projects"><small>04 / SELECTED WORK</small><h2>Project showcase</h2><div class="grid"><article class="card"><small>ANALYSIS</small><h3>Acquisition research</h3><p>Business screening and financial evaluation workflows.</p></article><article class="card"><small>OPERATIONS</small><h3>Real estate workflow management</h3><p>CRM data quality, lead tracking and operational reporting.</p></article><article class="card"><small>DESIGN</small><h3>Marketing portfolio</h3><p>Professional promotional graphics and educational content concepts.</p></article></div><p>Detailed work samples will be added after review.</p></section></main><footer>Patrick Batol · Professional Career Portfolio</footer><script>
-const c=document.getElementById('rain'),ctx=c.getContext('2d');let drops=[];function resize(){c.width=innerWidth;c.height=innerHeight;drops=Array(Math.ceil(c.width/20)).fill(0).map(()=>Math.random()*c.height/20)}resize();addEventListener('resize',resize);if(!matchMedia('(prefers-reduced-motion: reduce)').matches){setInterval(()=>{ctx.fillStyle='rgba(7,17,14,.12)';ctx.fillRect(0,0,c.width,c.height);ctx.fillStyle='#65ffa9';ctx.font='15px monospace';drops.forEach((y,i)=>{ctx.fillText('01アイウエオ'[Math.floor(Math.random()*7)],i*20,y*20);drops[i]=y*20>c.height&&Math.random()>.975?0:y+1})},85)}
-</script></body></html>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Patrick C. Batol | Portfolio</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#07110e;color:#effff5;font:17px/1.65 system-ui,sans-serif}canvas{position:fixed;inset:0;z-index:-1;opacity:.2}header{position:sticky;top:0;background:#07110ef2;padding:16px 5%;border-bottom:1px solid #286044;z-index:2;display:flex;gap:20px;flex-wrap:wrap}a{color:#65ffa9}main{max-width:1150px;margin:auto;padding:0 24px}section{padding:50px 0;border-bottom:1px solid #286044;scroll-margin-top:100px}h1{font-size:clamp(44px,8vw,90px);line-height:1.05}h2{font-size:32px}small{color:#65ffa9;letter-spacing:2px}p{color:#b4c9bd;white-space:pre-line}.hero{display:flex;align-items:center;gap:40px;flex-wrap:wrap;min-height:65vh}.hero img{width:250px;border-radius:50%;border:2px solid #65ffa9}.hero div{flex:1;min-width:260px}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}.gallery img{width:100%;max-height:560px;object-fit:contain;background:#10231a;border:1px solid #286044;border-radius:8px}.card{background:#10231ae8;padding:24px;border:1px solid #286044;border-radius:8px;margin:16px 0}footer{text-align:center;padding:30px}@media(prefers-reduced-motion:reduce){canvas{display:none}html{scroll-behavior:auto}}</style><body><canvas aria-hidden="true"></canvas><header><strong>PB / PORTFOLIO</strong><a href="#about">About</a><a href="#career">Career</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></header><main><section class="hero"><div><small>CAREER PORTFOLIO / SYSTEM ONLINE</small><h1>Patrick C. Batol</h1><p>CRM administration / Automation / Reporting
+Business support / Project leadership
+10+ years of professional experience</p><a href="#projects">Explore work samples</a></div><img src="photo-01-1.jpg" alt="Patrick C. Batol"></section><section id="about"><h2>About me</h2><p>P R O F I L E
+About me
+A practical background spanning technical support, business systems and operational leadership.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+I help teams work more
+efficiently.
+My experience combines customer
+support, data reporting, CRM
+administration, real estate
+operations and hands-on project
+delivery. I enjoy solving technical
+problems, organizing processes and
+making day-to-day work easier to
+manage.
+Systems &amp; automation
+CRM administration,
+integrations and workflow
+automation.
+Business support
+Inbox management, research,
+follow-ups and team
+coordination.
+Data &amp; reporting
+KPI dashboards, Excel, Power
+BI and performance
+monitoring.
+Team leadership
+Recruitment, training,
+coaching and project delivery.</p></section><section id="career"><h2>Career journey</h2><p>C A R E E R  J O U R N E Y
+Experience at a glance
+Six organizations, with increasing responsibility across technology, support and operations.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+2012–2014
+Excel Technical Training Center
+IT Head
+Jul 2014–Jan 2015
+Transcom
+Technical Support Representative · Comcast
+Feb–Sep 2015
+Teleperformance
+Technical Support Representative · AT&amp;T
+Oct 2015–Jan 2023
+Concentrix
+Email Support → SME → Reports Analyst
+Feb 2023–Jan 2026
+Equity Consultant Pros LLC
+Systems Manager / EA / Supervisor / Leads Specialist
+Mar–Aug 2026
+We Are IT Philippines Inc.
+Independent Contractor · Starlink Enterprise
+Deployment</p></section><section id="operations"><h2>Real estate operations</h2><p>E Q U I T Y  C O N S U L T A N T  P R O S  L L C   /   F E B  2 0 2 3  –  J A N  2 0 2 6
+Real estate operations
+Systems Manager / Executive Assistant / Supervisor / Leads Specialist
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+Systems administration
+Managed integrations and workflow automations across
+Podio, REISift, Launch Control and PropStream.
+Team supervision
+Monitored cold-calling agents, availability, breaks, after-call
+work and live calls.
+Lead research &amp; quality
+Sourced residential and commercial leads; audited
+residential leads against client criteria.
+Executive support &amp; reporting
+Managed client correspondence, followed up with realtors
+and county offices, maintained KPI dashboards and
+prepared reports.</p></section><section id="projects"><small>SELECTED WORK</small><h2>Project showcase</h2><article class="card"><h3>CRM administration & lead intake</h3><div class="gallery"><a href="photo-05-1.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-05-1.jpg" alt="CRM administration &amp; lead intake – image 1"></a><a href="photo-05-2.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-05-2.jpg" alt="CRM administration &amp; lead intake – image 2"></a></div><p>W O R K  S A M P L E  0 1   /   P O D I O
+CRM administration &amp; lead intake
+Examples of enterprise lead management and webform configuration.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+Podio enterprise lead workspace  •  Record details masked
+Podio lead intake form  •  Embed details masked
+M Y  R E S P O N S I B I L I T I E S
+Managed CRM records and supported lead intake processes, helping organize property information for the
+acquisition team.</p></article><article class="card"><h3>Database & list management</h3><div class="gallery"><a href="photo-06-1.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-06-1.jpg" alt="Database &amp; list management – image 1"></a><a href="photo-06-2.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-06-2.jpg" alt="Database &amp; list management – image 2"></a></div><p>W O R K  S A M P L E  0 2   /   R E I S I F T  ( D A T A S I F T )
+Database &amp; list management
+Property records, status tracking and dashboard monitoring.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+Property records and lead statuses  •  Identifiers masked
+Database overview dashboard  •  Internal figures masked
+M Y  R E S P O N S I B I L I T I E S
+Managed lead databases and worked with property lists and record statuses to support organized real estate
+operations.</p></article><article class="card"><h3>Property research & lead sourcing</h3><div class="gallery"><a href="photo-07-1.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-07-1.jpg" alt="Property research &amp; lead sourcing – image 1"></a></div><p>W O R K  S A M P L E  0 3   /   P R O P S T R E A M
+Property research &amp; lead sourcing
+Daily research across residential and commercial property opportunities.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+PropStream property list workspace  •  Private record details masked
+R E S E A R C H  &amp;  V A L I D A T I O N
+Used PropStream and other property
+research platforms.
+Sourced leads through ArcGIS county maps,
+CoStar, Foreclosures Daily, MLS and
+8020REI.
+Reviewed residential leads against client
+criteria.
+Requested code violation and water-related
+lists from county offices.</p></article><article class="card"><h3>Connecting business platforms</h3><div class="gallery"><a href="photo-08-1.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-08-1.jpg" alt="Connecting business platforms – image 1"></a><a href="photo-08-2.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-08-2.jpg" alt="Connecting business platforms – image 2"></a></div><p>W O R K  S A M P L E  0 4   /   S Y S T E M S  I N T E G R A T I O N
+Connecting business platforms
+Integration settings and webhook-triggered workflow configuration.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+REISift integration settings: API, webhooks and CallTools
+Podio workflow editor  •  Webhook endpoint masked
+M Y  R E S P O N S I B I L I T I E S
+Managed system integrations and workflow automations to support data accuracy and reduce repetitive work across
+business tools.</p></article><article class="card"><h3>Automating routine operations</h3><div class="gallery"><a href="photo-09-1.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-09-1.jpg" alt="Automating routine operations – image 1"></a></div><p>W O R K  S A M P L E  0 5   /   W O R K F L O W  A U T O M A T I O N
+Automating routine operations
+A Podio workflow example for cold-calling lead creation.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+Workflow library and lead creation recipe  •  Internal notice masked
+I L L U S T R A T E D  W O R K F L O W
+01
+New cold-calling lead
+↓
+02
+Check required property
+information
+↓
+03
+Create or update CRM records
+Example of workflow logic shown in the supplied
+configuration, not a measured outcome.</p></article><article class="card"><h3>Power BI performance dashboard</h3><div class="gallery"><a href="photo-10-1.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-10-1.jpg" alt="Power BI performance dashboard – image 1"></a></div><p>W O R K  S A M P L E  0 6   /   E Q U I T Y  C O N S U L T A N T  P R O S  L L C
+Power BI performance dashboard
+Created a KPI dashboard for real estate operations, with lead metrics connected directly to Podio.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+My Power BI dashboard  •  Employee names and internal values masked
+W H A T  T H E  D A S H B O A R D  T R A C K S
+Monthly and weekly leads by
+channel.
+Agent status logs and time
+allocation.
+Call dispositions and outcomes.
+Monthly and weekly dial volumes.</p></article><article class="card"><h3>ArcGIS property research & zoning analysis</h3><div class="gallery"><a href="photo-11-1.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-11-1.jpg" alt="ArcGIS property research &amp; zoning analysis – image 1"></a></div><p>W O R K  S A M P L E  0 7   /   E Q U I T Y  C O N S U L T A N T  P R O S  L L C
+ArcGIS property research &amp; zoning analysis
+Sample property list compiled from ArcGIS research for a real estate client.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+Excel property research list  •  Client and property identifiers masked
+R E S E A R C H  O U T P U T
+Organized property records into a
+city-level research list.
+Reviewed zoning categories and
+allowable dwelling units per acre.
+Tracked acreage and estimated unit
+counts for lead screening.</p></article><article class="card"><h3>Python automation for ArcGIS data extraction</h3><div class="gallery"><a href="photo-12-1.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-12-1.jpg" alt="Python automation for ArcGIS data extraction – image 1"></a></div><p>W O R K  S A M P L E  0 8   /   E Q U I T Y  C O N S U L T A N T  P R O S  L L C
+Python automation for ArcGIS data extraction
+A Python script and live execution output from a Salt Lake City parcel data extraction.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+Python source code and execution log  •  Local file paths masked
+H O W  T H E  S C R I P T  W O R K S
+Queries an ArcGIS REST API using
+Python requests.
+Retrieves records in batches of
+1,000 using pagination.
+Processes JSON feature attributes
+for further analysis.
+23,000
+Records retrieved at the point shown</p></article><article class="card"><h2>Starlink enterprise deployment</h2><p>W E  A R E  I T  P H I L I P P I N E S  I N C .   /   M A R  –  A U G  2 0 2 6
+Starlink enterprise deployment
+Independent Contractor  /  Founded and led a company to deliver installations across rural schools.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+Project leadership
+Led the operation from initial
+team setup to field
+deployment and project
+delivery for Starlink Gen 3
+Enterprise installations.
+People
+Recruitment, training and team
+monitoring.
+Planning
+Strategy and operational
+coordination.
+Operations
+Payroll and logistics management.
+Delivery
+Oversight of rural school
+installations and project delivery.</p></article><article class="card"><h3>Recruitment & technical training</h3><div class="gallery"><a href="photo-15-1.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-15-1.jpg" alt="Recruitment &amp; technical training – image 1"></a><a href="photo-15-2.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-15-2.jpg" alt="Recruitment &amp; technical training – image 2"></a></div><p>S T A R L I N K  P R O J E C T   /   T E A M  P R E P A R A T I O N
+Recruitment &amp; technical training
+As an independent contractor, I organized and trained the installation team before field deployment.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+Hands-on team training and cable preparation
+Network cabling tools and practical exercises
+M Y  R O L E
+Recruitment, team training, task coordination and preparation for on-
+site installations.</p></article><article class="card"><h3>Equipment delivery & coordination</h3><div class="gallery"><a href="photo-16-1.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-16-1.jpg" alt="Equipment delivery &amp; coordination – image 1"></a><a href="photo-16-2.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-16-2.jpg" alt="Equipment delivery &amp; coordination – image 2"></a><a href="photo-16-3.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-16-3.jpg" alt="Equipment delivery &amp; coordination – image 3"></a><a href="photo-16-4.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-16-4.jpg" alt="Equipment delivery &amp; coordination – image 4"></a></div><p>S T A R L I N K  P R O J E C T   /   L O G I S T I C S
+Equipment delivery &amp; coordination
+Coordinated the movement of Starlink kits, network equipment, UPS units and installation materials.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+Project photos: equipment at delivery locations  •  Selected tracking labels masked</p></article><article class="card"><h3>On-site installation & project completion</h3><div class="gallery"><a href="photo-17-1.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-17-1.jpg" alt="On-site installation &amp; project completion – image 1"></a><a href="photo-17-2.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-17-2.jpg" alt="On-site installation &amp; project completion – image 2"></a><a href="photo-17-3.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-17-3.jpg" alt="On-site installation &amp; project completion – image 3"></a></div><p>S T A R L I N K  P R O J E C T   /   F I E L D  D E P L O Y M E N T
+On-site installation &amp; project completion
+Field installation and school-site documentation from the rural connectivity project.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+Starlink rooftop installation
+Installation team and school representatives
+School-site documentation
+P R O J E C T  D E L I V E R Y
+Oversaw installation activities and
+coordinated project delivery.</p></article><article class="card"><h3>Wonder Vault | YouTube Shorts</h3><div class="gallery"><a href="photo-19-1.jpg" target="_blank" rel="noopener"><img loading="lazy" src="photo-19-1.jpg" alt="Wonder Vault | YouTube Shorts – image 1"></a></div><p>P E R S O N A L  P R O J E C T   /   A I - A S S I S T E D  C O N T E N T  C R E A T I O N
+Wonder Vault | YouTube Shorts
+A short-term personal project to develop my skills in AI-assisted short-form video creation.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+My YouTube channel  •  Sample Shorts and channel branding
+W H A T  I  P R A C T I C E D
+Creating short-form videos with AI-assisted tools.
+Editing vertical videos using CapCut.
+Combining visuals, captions and channel branding.
+Publishing YouTube Shorts as a hands-on learning exercise.
+26 videos  /  87 subscribers
+Channel snapshot. I stopped after a few weeks; this was a skills-
+development project, not paid client work.</p></article></section><section id="experience-13"><h2>Concentrix</h2><p>C O N C E N T R I X   /   O C T  2 0 1 5  –  J A N  2 0 2 3
+Reporting, coaching &amp; customer service
+Progressed from frontline email support to subject matter expertise and business reporting.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+01
+Email Support
+Representative
+Oct 2015 – Feb 2018
+Resolved customer inquiries via
+email, maintained service quality
+and met performance targets.
+02
+Subject Matter Expert
+(SME)
+Feb 2018 – Mar 2020
+Coached agents, handled
+escalations, provided process
+guidance and supported
+performance improvement.
+03
+Reports Analyst
+Mar 2020 – Jan 2023
+Analyzed operational data,
+tracked KPIs, built Excel and
+Power BI dashboards and
+supported process improvement.</p></section><section id="experience-18"><h2>Early career</h2><p>E A R L Y  C A R E E R   /   2 0 1 2  –  2 0 1 5
+Technical support &amp; IT operations
+A hands-on technical foundation in computer maintenance and internet troubleshooting.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+Excel Technical Training Center
+IT Head  |  2012–2014
+Managed computer maintenance,
+troubleshot hardware and software
+issues, and kept training center
+workstations operational.
+Transcom
+Comcast Technical Support
+Jul 2014–Jan 2015
+Assisted customers via live chat and
+guided them through technical
+troubleshooting.
+Teleperformance
+AT&amp;T Technical Support
+Feb–Sep 2015
+Handled inbound/outbound support
+calls, coordinated with field
+technicians, and recommended
+relevant upgrades.</p></section><section id="skills"><h2>Skills and education</h2><p>S K I L L S  &amp;  E D U C A T I O N
+Tools I work with
+A mix of operational systems, research tools, reporting and creative software.
+P A T R I C K  C .  B A T O L   /   P R O F E S S I O N A L  P O R T F O L I O
+CRM &amp; real estate
+Salesforce • Podio • REISift • PropStream • Launch Control •
+SmrtPhone
+Reporting &amp; automation
+Power BI • Excel • Zapier • Python • APIs &amp; webhooks
+Research &amp; creative
+ArcGIS • CoStar • MLS • 8020REI • Canva • ComfyUI • CapCut
+Education
+BS Computer Science  |  2008–2012
+St. John Technological College of the Philippines
+Core strengths: business support, systems administration, data analysis, lead research and team coordination.</p></section><section id="contact"><h2>Let’s connect</h2><p>Patrick C. Batol · Metro Manila, Philippines</p></section></main><footer>Patrick C. Batol</footer><script>const c=document.querySelector('canvas'),x=c.getContext('2d');let d;function r(){c.width=innerWidth;c.height=innerHeight;d=Array(Math.ceil(c.width/20)).fill(0).map(()=>Math.random()*c.height/20)}r();addEventListener('resize',r);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{x.fillStyle='#07110e22';x.fillRect(0,0,c.width,c.height);x.fillStyle='#65ffa9';x.font='15px monospace';d.forEach((y,i)=>{x.fillText(Math.random()>.5?'1':'0',i*20,y*20);d[i]=y*20>c.height&&Math.random()>.97?0:y+1})},85);</script></body></html>
